@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987421672293",
+    "project_id": "lab11-makeitso-dd501",
+    "storage_bucket": "lab11-makeitso-dd501.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987421672293:android:b82d5ef1b466cb746f978c",
+        "android_client_info": {
+          "package_name": "com.example.makeitso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrsHVBaMNrdj2i0zFWeHs_ntlIsLyXoQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
